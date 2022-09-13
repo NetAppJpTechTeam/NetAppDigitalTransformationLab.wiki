@@ -1,5 +1,3 @@
-Welcome to the NetAppDigitalTransformationLab wiki!
-
 Azure上でANFを利用する際、実行手順：
 
 1、NetAppアカウントが必要のため、既に持ってる方はこのステップをスキップ；まだお持ちではない方は下記の通り：
@@ -9,3 +7,21 @@ Azure上でANFを利用する際、実行手順：
 
 
 ![image](https://user-images.githubusercontent.com/112911595/189811377-d9590b44-552e-46ea-aedf-c0eb6b378432.png)
+
+2、容量プールの作成：
+メニューバーの「ストレージ　サービス」とのカテゴリー配下の「容量プール」をクリックし、該当項目を選択し、「作成」を押します。
+＊該当項目の詳細もし確認したい場合、
+サービスレベルーー＞
+プールサイズーー＞
+QoSーー＞
+![image](https://user-images.githubusercontent.com/112911595/189812206-bfc29a94-a03e-478d-896b-55f71c4893f5.png)
+
+3、ボリュームの作成：
+
+
+
+
+削除流れ：
+ボリューム削除ーー＞容量プール削除
+Or
+直接的にリソースグループの削除
