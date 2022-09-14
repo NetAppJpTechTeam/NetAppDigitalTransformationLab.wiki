@@ -20,6 +20,9 @@ ANF(Azure NetApp Files)が愛用されている理由の一つはNFS、SMB、ま
 *Unix Permissions: \
 
 
+![image](https://user-images.githubusercontent.com/112911595/190041160-1bf77662-4683-4894-a28d-2ac29572680e.png)
+
+
 
 ◆「Tags」\
 ◆「Review+create」
