@@ -10,3 +10,5 @@ ANF(Azure NetApp Files)が愛用されている理由の一つはNFS、SMB、ま
 -Quota:\
 -Virtual network:Azure上使ってるリソースのV-netになりますので、もし複数のリソースを持つ場合、該当リソースのV-netを選択する \
 -Delegated subnet:指定されたリソースのSubnetになりますが、もし管理上の都合によりDefault以外のSubnetを利用する場合、新規のSubnet作成も可能です。\
+
+◆「Protocol」
