@@ -5,4 +5,4 @@ ANF(Azure NetApp Files)が愛用されている理由の一つはNFS、SMB、ま
 ![image](https://user-images.githubusercontent.com/112911595/190039709-f04035ee-c231-42fa-b6df-0ac61a68375d.png)
 
 
-イメージ図のように③のところに幾つか詳細内容を指定する必要があります：
+イメージ図のように③のところに幾つか必要項目の指定が必要になります：
