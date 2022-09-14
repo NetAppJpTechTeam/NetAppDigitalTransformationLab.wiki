@@ -14,9 +14,9 @@
 ![image](https://user-images.githubusercontent.com/112911595/189812206-bfc29a94-a03e-478d-896b-55f71c4893f5.png)
 
 ＊該当項目の詳細もし確認したい場合\
-サービスレベル➤https://docs.microsoft.com/ja-jp/azure/azure-netapp-files/azure-netapp-files-service-levels \
-プールサイズ➤ 容量プールの最小サイズは 4 TiB です。 容量プールのサイズは 1 TiB 単位で変更できます\
-QoS➤[手動] と [自動] のどちらの種類の QoS を使用するかを指定します \
+◆サービスレベル➤https://docs.microsoft.com/ja-jp/azure/azure-netapp-files/azure-netapp-files-service-levels \
+◆プールサイズ➤ 容量プールの最小サイズは 4 TiB です。 容量プールのサイズは 1 TiB 単位で変更できます\
+◆QoS➤[手動] と [自動] のどちらの種類の QoS を使用するかを指定します \
 
 
 
