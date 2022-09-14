@@ -14,7 +14,7 @@ Azure上でANFを利用する際、実行手順：
 
 ＊該当項目の詳細もし確認したい場合\
 サービスレベルーー＞https://docs.microsoft.com/ja-jp/azure/azure-netapp-files/azure-netapp-files-service-levels \
-プールサイズーー＞
+プールサイズーー＞ \
 QoSーー＞
 
 
