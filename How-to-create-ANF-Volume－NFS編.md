@@ -12,5 +12,14 @@ ANF(Azure NetApp Files)が愛用されている理由の一つはNFS、SMB、ま
 -Delegated subnet:指定されたリソースのSubnetになりますが、もし管理上の都合によりDefault以外のSubnetを利用する場合、新規のSubnet作成も可能です。\
 
 ◆「Protocol」\
+-Protocol type: \
+-Configuration:\
+*File Path: \
+*Versions: \
+*LDAP: \
+*Unix Permissions: \
+
+
+
 ◆「Tags」\
 ◆「Review+create」
