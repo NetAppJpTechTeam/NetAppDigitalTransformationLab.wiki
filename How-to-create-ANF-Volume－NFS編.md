@@ -2,6 +2,7 @@ ANF(Azure NetApp Files)が愛用されている理由の一つはNFS、SMB、ま
 本章はNFSボリュームの作成についてのご案内となります。
 
 ボリューム作成にあたって、利用しようとする関連情報が作成時に押さえていくと便利です。
-![image](https://user-images.githubusercontent.com/112911595/190038876-9204e608-0cd8-450f-9b6e-6b9f1f421744.png)
+![image](https://user-images.githubusercontent.com/112911595/190039709-f04035ee-c231-42fa-b6df-0ac61a68375d.png)
+
 
 イメージ図のように③のところに幾つか詳細内容を指定する必要があります：
