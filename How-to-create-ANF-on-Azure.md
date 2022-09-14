@@ -10,8 +10,9 @@ Azure上でANFを利用する際、実行手順：
 
 2、容量プールの作成：
 メニューバーの「ストレージ　サービス」とのカテゴリー配下の「容量プール」をクリックし、該当項目を選択し、「作成」を押します。
+
 ＊該当項目の詳細もし確認したい場合、
-サービスレベルーー＞
+サービスレベルーー＞https://docs.microsoft.com/ja-jp/azure/azure-netapp-files/azure-netapp-files-service-levels
 プールサイズーー＞
 QoSーー＞
 ![image](https://user-images.githubusercontent.com/112911595/189812206-bfc29a94-a03e-478d-896b-55f71c4893f5.png)
